@@ -1,0 +1,14 @@
+command_id: 7DF.7ED.22B056
+test_cases:
+- expected_values:
+    MG3_HVBAT_TEMP: 24.5
+  response: 7ED0562B05681E2
+- expected_values:
+    MG3_HVBAT_TEMP: 30
+  response: 7ED0562B0568C00
+- expected_values:
+    MG3_HVBAT_TEMP: 30.5
+  response: 7ED0562B0568DFE
+- expected_values:
+    MG3_HVBAT_TEMP: 37
+  response: 7ED0562B0569A06

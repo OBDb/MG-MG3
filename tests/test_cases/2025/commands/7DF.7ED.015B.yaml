@@ -1,0 +1,8 @@
+command_id: 7DF.7ED.015B
+test_cases:
+- expected_values:
+    MG3_SOC: 30.58824
+  response: 7ED03415B4E
+- expected_values:
+    MG3_SOC: 72.54902
+  response: 7ED03415BB9

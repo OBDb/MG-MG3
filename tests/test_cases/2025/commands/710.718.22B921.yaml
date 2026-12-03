@@ -1,0 +1,60 @@
+command_id: 710.718.22B921
+test_cases:
+- expected_values:
+    MG3_GWM_ODO: 9456
+  response: |-
+    718100962B9210024F0
+    718210024F0AAAAAAAA
+- expected_values:
+    MG3_GWM_ODO: 9471
+  response: |-
+    718100962B9210024FF
+    718210024FDAAAAAAAA
+- expected_values:
+    MG3_GWM_ODO: 9472
+  response: |-
+    718100962B921002500
+    718210024FDAAAAAAAA
+- expected_values:
+    MG3_GWM_ODO: 31183
+  response: |-
+    718100962B9210079CF
+    718210079CFAAAAAAAA
+- expected_values:
+    MG3_GWM_ODO: 32704
+  response: |-
+    718100962B921007FC0
+    71821007FC0AAAAAAAA
+- expected_values:
+    MG3_GWM_ODO: 32797
+  response: |-
+    718100962B92100801D
+    7182100801DAAAAAAAA
+- expected_values:
+    MG3_GWM_ODO: 37722
+  response: |-
+    718100962B92100935A
+    7182100934EAAAAAAAA
+- expected_values:
+    MG3_GWM_ODO: 37892
+  response: |-
+    718100962B921009404
+    71821009404AAAAAAAA
+- expected_values:
+    MG3_GWM_ODO: 31221
+  response: |-
+    7E9044142008C
+    718100962B9210079F5
+    718210079F0AAAAAAAA
+- expected_values:
+    MG3_GWM_ODO: 31221
+  response: |-
+    7EE0441423698
+    718100962B9210079F5
+    718210079F0AAAAAAAA
+- expected_values:
+    MG3_GWM_ODO: 31221
+  response: |-
+    7EE04414236AB
+    718100962B9210079F5
+    718210079F0AAAAAAAA

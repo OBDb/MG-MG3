@@ -1,0 +1,14 @@
+command_id: 7DF.7ED.22B048
+test_cases:
+- expected_values:
+    MG3_HVBAT_CHARGING: 0
+  response: 7ED0562B0488250
+- expected_values:
+    MG3_HVBAT_CHARGING: 0
+  response: 7ED0562B04888FE
+- expected_values:
+    MG3_HVBAT_CHARGING: 0
+  response: 7ED0562B0488C00
+- expected_values:
+    MG3_HVBAT_CHARGING: 0
+  response: 7ED0562B0489A4C

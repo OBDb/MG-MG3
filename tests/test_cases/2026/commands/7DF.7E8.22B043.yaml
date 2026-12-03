@@ -1,0 +1,37 @@
+command_id: 7DF.7E8.22B043
+test_cases:
+- expected_values:
+    MG3_FUEL_TANK_LEVEL: 16.5
+  response: |-
+    7E80562B04300A5
+    7ED0462B0430A
+- expected_values:
+    MG3_FUEL_TANK_LEVEL: 16.5
+  response: |-
+    7E80562B04300A5
+    7ED0462B0438F
+- expected_values:
+    MG3_FUEL_TANK_LEVEL: 17
+  response: |-
+    7E80562B04300AA
+    7ED0462B04390
+- expected_values:
+    MG3_FUEL_TANK_LEVEL: 18
+  response: |-
+    7E80562B04300B4
+    7ED0462B04307
+- expected_values:
+    MG3_FUEL_TANK_LEVEL: 18
+  response: |-
+    7ED0462B04300
+    7E80562B04300B4
+- expected_values:
+    MG3_FUEL_TANK_LEVEL: 0
+  response: |-
+    7ED0462B04391
+    7E80562B0430000
+- expected_values:
+    MG3_FUEL_TANK_LEVEL: 18
+  response: |-
+    7ED0462B04393
+    7E80562B04300B4

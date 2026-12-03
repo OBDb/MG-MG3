@@ -1,0 +1,17 @@
+command_id: 710.718.22D001
+test_cases:
+- expected_values:
+    MG3_GWM_STATUS: 0
+  response: 7180462D00100
+- expected_values:
+    MG3_GWM_STATUS: 2
+  response: 7180462D00102
+- expected_values:
+    MG3_GWM_STATUS: 17
+  response: 7180462D00111
+- expected_values:
+    MG3_GWM_STATUS: 119
+  response: 7180462D00177
+- expected_values:
+    MG3_GWM_STATUS: 238
+  response: 7180462D001EE

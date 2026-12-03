@@ -1,0 +1,32 @@
+command_id: 7DF.7E8.22B110
+test_cases:
+- expected_values:
+    MG3_ECM_B110_RAW: 0
+  response: |-
+    7E80562B1100000
+    7ED0562B1109114
+- expected_values:
+    MG3_ECM_B110_RAW: 65
+  response: |-
+    7ED0562B1108F66
+    7E80562B1100041
+- expected_values:
+    MG3_ECM_B110_RAW: -127
+  response: |-
+    7ED0562B1108FA2
+    7E80562B110FF81
+- expected_values:
+    MG3_ECM_B110_RAW: 111
+  response: |-
+    7ED0562B11090B0
+    7E80562B110006F
+- expected_values:
+    MG3_ECM_B110_RAW: 11
+  response: |-
+    7ED0562B11091E6
+    7E80562B110000B
+- expected_values:
+    MG3_ECM_B110_RAW: 164
+  response: |-
+    7ED0562B11091FA
+    7E80562B11000A4

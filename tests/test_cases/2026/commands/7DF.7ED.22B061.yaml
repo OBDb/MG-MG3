@@ -1,0 +1,37 @@
+command_id: 7DF.7ED.22B061
+test_cases:
+- expected_values:
+    MG3_HVBAT_SOH: 100
+  response: |-
+    7E80462B06100
+    7ED0562B0618F98
+- expected_values:
+    MG3_HVBAT_SOH: 100
+  response: |-
+    7E80462B06100
+    7ED0562B0618FDE
+- expected_values:
+    MG3_HVBAT_SOH: 100
+  response: |-
+    7E80462B06100
+    7ED0562B0618FF2
+- expected_values:
+    MG3_HVBAT_SOH: 100
+  response: |-
+    7E80462B06100
+    7ED0562B0619010
+- expected_values:
+    MG3_HVBAT_SOH: 100
+  response: |-
+    7ED0562B0618732
+    7E80462B06152
+- expected_values:
+    MG3_HVBAT_SOH: 100
+  response: |-
+    7ED0562B0618CFA
+    7E80462B0611B
+- expected_values:
+    MG3_HVBAT_SOH: 100
+  response: |-
+    7ED0562B0619538
+    7E80462B0613D

@@ -1,0 +1,32 @@
+command_id: 7DF.7ED.22B115
+test_cases:
+- expected_values:
+    MG3_BMS_B115_RAW: 36700
+  response: |-
+    7E80462B11500
+    7ED0562B1158F5C
+- expected_values:
+    MG3_BMS_B115_RAW: 36770
+  response: |-
+    7E80462B11500
+    7ED0562B1158FA2
+- expected_values:
+    MG3_BMS_B115_RAW: 36960
+  response: |-
+    7E80462B11500
+    7ED0562B1159060
+- expected_values:
+    MG3_BMS_B115_RAW: 36680
+  response: |-
+    7ED0562B1158F48
+    7E80462B11500
+- expected_values:
+    MG3_BMS_B115_RAW: 36830
+  response: |-
+    7ED0562B1158FDE
+    7E80462B11500
+- expected_values:
+    MG3_BMS_B115_RAW: 37140
+  response: |-
+    7ED0562B1159114
+    7E80462B11500
