@@ -1,0 +1,7 @@
+command_id: 7DF.7E8.22B061
+test_cases:
+- expected_values:
+    MG3_ECM_B061_RAW: 0
+  response: |-
+    7ED0562B06193B2
+    7E80462B06100

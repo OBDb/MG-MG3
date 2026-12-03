@@ -1,0 +1,19 @@
+command_id: 7DF.7ED.22B061
+test_cases:
+- expected_values:
+    MG3_HVBAT_SOH: 100
+  response: 7ED0562B061820A
+- expected_values:
+    MG3_HVBAT_SOH: 100
+  response: 7ED0562B0618C00
+- expected_values:
+    MG3_HVBAT_SOH: 100
+  response: 7ED0562B0618DFE
+- expected_values:
+    MG3_HVBAT_SOH: 100
+  response: |-
+    7ED0562B06193B2
+    7E80462B06100
+- expected_values:
+    MG3_HVBAT_SOH: 100
+  response: 7ED0562B06199CA

@@ -1,0 +1,38 @@
+command_id: 7DF.7E8.22B029
+test_cases:
+- expected_values:
+    MG3_ECM_B029_RAW: 151
+  response: |-
+    7E80562B0290097
+    7ED0462B02959
+    7EE0462B02900
+- expected_values:
+    MG3_ECM_B029_RAW: 259
+  response: |-
+    7E80562B0290103
+    7ED0462B02961
+    7EE0462B02900
+- expected_values:
+    MG3_ECM_B029_RAW: 151
+  response: |-
+    7ED0462B02958
+    7E80562B0290097
+    7EE0462B02900
+- expected_values:
+    MG3_ECM_B029_RAW: 151
+  response: |-
+    7ED0462B0295A
+    7EE0462B02900
+    7E80562B0290097
+- expected_values:
+    MG3_ECM_B029_RAW: 151
+  response: |-
+    7ED0462B02969
+    7E80562B0290097
+    7EE0462B02900
+- expected_values:
+    MG3_ECM_B029_RAW: 151
+  response: |-
+    7EE0462B02900
+    7E80562B0290097
+    7ED0462B0295A

@@ -1,0 +1,14 @@
+command_id: 7DF.7ED.22B113
+test_cases:
+- expected_values:
+    MG3_BMS_B113_RAW: 36670
+  response: 7ED0562B1138F3E
+- expected_values:
+    MG3_BMS_B113_RAW: 36830
+  response: 7ED0562B1138FDE
+- expected_values:
+    MG3_BMS_B113_RAW: 37130
+  response: 7ED0562B113910A
+- expected_values:
+    MG3_BMS_B113_RAW: 37510
+  response: 7ED0562B1139286
