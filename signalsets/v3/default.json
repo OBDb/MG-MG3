@@ -38,7 +38,7 @@
   ]},
 { "hdr": "7DF", "rax": "7E8", "dbg": true, "cmd": {"22": "B034"}, "freq": 1,
   "signals": [
-    {"id": "MG3_EO_T", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature"}
+    {"id": "MG3_EO_T", "path": "Engine", "fmt": { "len": 8, "max": 143.25, "min": -48, "mul": 0.75, "add": -48, "unit": "celsius" }, "name": "Engine oil temperature", "suggestedMetric": "engineOilTemperature"}
   ]},
 { "hdr": "7DF", "rax": "7E8", "dbg": true, "cmd": {"22": "B036"}, "freq": 1,
   "signals": [
@@ -46,7 +46,7 @@
   ]},
 { "hdr": "7DF", "rax": "7E8", "cmd": {"22": "B043"}, "freq": 1, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
-    {"id": "MG3_FUEL_TANK_LEVEL", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Fuel tank level"}
+    {"id": "MG3_FUEL_TANK_LEVEL", "path": "Fuel", "fmt": { "len": 16, "max": 6553.5, "div": 10, "unit": "liters" }, "name": "Fuel tank level", "suggestedMetric": "fuelTankLevel"}
   ]},
 { "hdr": "7DF", "rax": "7E8", "cmd": {"22": "B045"}, "freq": 5, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
@@ -102,7 +102,7 @@
   ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"01": "0C"}, "freq": 0.25, "dbgfilter": { "to": 2024, "from": 2026 },
   "signals": [
-    {"id": "MG3_RPM", "path": "Engine", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Engine RPM"}
+    {"id": "MG3_RPM", "path": "Engine", "fmt": { "len": 16, "max": 16383.75, "div": 4, "unit": "rpm" }, "name": "Engine RPM", "suggestedMetric": "engineSpeed"}
   ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"01": "0D"}, "freq": 0.25, "dbgfilter": { "to": 2021, "years": [2023, 2024], "from": 2027 },
   "signals": [
@@ -145,7 +145,7 @@
   ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B043"}, "freq": 0.25, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
-    {"id": "MG3_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 250, "div": 40, "add": -1000, "unit": "amps" }, "name": "HV battery current"}
+    {"id": "MG3_HVBAT_CURRENT", "path": "Battery", "fmt": { "len": 16, "max": 250, "div": 40, "add": -1000, "unit": "amps" }, "name": "HV battery current", "suggestedMetric": "tractionBatteryCurrent"}
   ]},
 { "hdr": "7DF", "rax": "7ED", "cmd": {"22": "B045"}, "freq": 60, "dbgfilter": { "to": 2025, "from": 2027 },
   "signals": [
